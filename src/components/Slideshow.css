@@ -1,0 +1,47 @@
+.slideshow {
+  text-align: center;
+  padding: 1rem;
+  color: #d63384;
+  max-width: 90%;
+  margin: auto;
+}
+
+.slide-img {
+  width: 100%;
+  max-width: 350px;
+  border-radius: 20px;
+  box-shadow: 0 0 20px rgba(255, 105, 180, 0.5);
+  margin-bottom: 1rem;
+}
+
+.slide-text {
+  font-size: 1.2rem;
+  font-weight: bold;
+  margin-bottom: 1rem;
+}
+
+.nav-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+button {
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  background-color: #ff69b4;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background-color: #d63384;
+}
+
+button:disabled {
+  background-color: #ffb6c1;
+  cursor: not-allowed;
+}
