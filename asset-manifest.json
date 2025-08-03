@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/friendship-day-site/static/css/main.9c506299.css",
+    "main.js": "/friendship-day-site/static/js/main.7b40d1e8.js",
+    "static/js/453.522ba679.chunk.js": "/friendship-day-site/static/js/453.522ba679.chunk.js",
+    "static/media/slide3.jpg": "/friendship-day-site/static/media/slide3.8b4bc5b50465111bfc75.jpg",
+    "static/media/slide4.jpg": "/friendship-day-site/static/media/slide4.9c73184602d5e2970e41.jpg",
+    "static/media/slide1.jpg": "/friendship-day-site/static/media/slide1.f2dc536cd32b631496d6.jpg",
+    "static/media/slide5.jpg": "/friendship-day-site/static/media/slide5.1130cc912be1c01d14f3.jpg",
+    "static/media/slide2.jpg": "/friendship-day-site/static/media/slide2.908499b671c3b0ff703e.jpg",
+    "index.html": "/friendship-day-site/index.html",
+    "main.9c506299.css.map": "/friendship-day-site/static/css/main.9c506299.css.map",
+    "main.7b40d1e8.js.map": "/friendship-day-site/static/js/main.7b40d1e8.js.map",
+    "453.522ba679.chunk.js.map": "/friendship-day-site/static/js/453.522ba679.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.9c506299.css",
+    "static/js/main.7b40d1e8.js"
+  ]
+}
